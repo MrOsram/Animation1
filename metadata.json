@@ -1,0 +1,783 @@
+{
+  "project": "گالری پروژه — شکاف سرخ",
+  "exported_at": "2026-12-10T21:43:35.583Z",
+  "count": 36,
+  "images": [
+    {
+      "order": 1,
+      "slug": "moon-over-the-sleeping-city",
+      "title": "ماه بر شهر خفته",
+      "title_en": "Moon Over the Sleeping City",
+      "chapter": "فصل هفتم — شهر در آتش",
+      "description": "پیش از گسترش آتش: ماه سرخ بزرگ بر فراز برج‌های چندطبقه، دود آبی-خاکستری در پایین و آتش‌های کوچک پراکنده. سردترین قاب مجموعه و نقطه‌ی شروع توالی آتش.",
+      "tags": [
+        "ماه سرخ",
+        "شهر",
+        "دود آبی",
+        "پیش از آتش"
+      ],
+      "width": 3324,
+      "height": 1232,
+      "original_bytes": 3549087,
+      "source_file": "extracted/",
+      "duplicate_files": [],
+      "text_on_image": null,
+      "zip_file": "images/01-moon-over-the-sleeping-city.webp"
+    },
+    {
+      "order": 2,
+      "slug": "one-window-lit",
+      "title": "یک پنجره‌ی روشن",
+      "title_en": "One Window Lit",
+      "chapter": "فصل هفتم — شهر در آتش",
+      "description": "همان نما با تغییری کوچک و معنادار: پنجره‌ای در برج سمت راست روشن شده و نور نارنجی داخلش دیده می‌شود. جزئیاتی که نشان می‌دهد آتش از درون خانه‌ها شروع شده است.",
+      "tags": [
+        "پنجره",
+        "جزئیات",
+        "آتش درونی",
+        "ماه سرخ"
+      ],
+      "width": 3328,
+      "height": 1232,
+      "original_bytes": 3709666,
+      "source_file": "extracted/",
+      "duplicate_files": [],
+      "text_on_image": null,
+      "zip_file": "images/02-one-window-lit.webp"
+    },
+    {
+      "order": 3,
+      "slug": "flames-climb-the-pagoda",
+      "title": "شعله بر بدنه‌ی معبد",
+      "title_en": "Flames Climb the Pagoda",
+      "chapter": "فصل هفتم — شهر در آتش",
+      "description": "آتش از طبقات پایین بالا می‌رود و معبد میانی را در بر می‌گیرد؛ ماه هنوز از پشت دود دیده می‌شود. رنگ‌ها از آبی به نارنجی چرخیده‌اند و دود ضخیم‌تر شده است.",
+      "tags": [
+        "شعله",
+        "معبد",
+        "دود",
+        "رنگ نارنجی"
+      ],
+      "width": 3332,
+      "height": 1240,
+      "original_bytes": 3737747,
+      "source_file": "extracted/",
+      "duplicate_files": [],
+      "text_on_image": null,
+      "zip_file": "images/03-flames-climb-the-pagoda.webp"
+    },
+    {
+      "order": 4,
+      "slug": "burning-from-within",
+      "title": "سوختن از درون",
+      "title_en": "Burning From Within",
+      "chapter": "فصل هفتم — شهر در آتش",
+      "description": "ساختمان سمت راست از داخل شعله گرفته و قاب پنجره‌ها روشن است؛ آتش به سقف‌ها رسیده. ماه از میان دود کم‌رنگ شده و جرقه‌ها در هوا شناورند.",
+      "tags": [
+        "آتش داخلی",
+        "پنجره",
+        "جرقه",
+        "گسترش"
+      ],
+      "width": 3328,
+      "height": 1240,
+      "original_bytes": 3947358,
+      "source_file": "extracted/",
+      "duplicate_files": [],
+      "text_on_image": null,
+      "zip_file": "images/04-burning-from-within.webp"
+    },
+    {
+      "order": 5,
+      "slug": "columns-of-smoke",
+      "title": "ستون‌های دود",
+      "title_en": "Columns of Smoke",
+      "chapter": "فصل هفتم — شهر در آتش",
+      "description": "آتش به اوج رسیده: ستون‌های دود سراسر قاب را پر کرده‌اند و ماه پشت آن‌ها محو شده است. خطوط افقی معبدها در برابر توده‌های عمودی دود، ترکیب‌بندی را می‌سازند.",
+      "tags": [
+        "دود",
+        "اوج آتش",
+        "ماه محو",
+        "ترکیب‌بندی"
+      ],
+      "width": 3328,
+      "height": 1244,
+      "original_bytes": 4106035,
+      "source_file": "extracted/",
+      "duplicate_files": [],
+      "text_on_image": null,
+      "zip_file": "images/05-columns-of-smoke.webp"
+    },
+    {
+      "order": 6,
+      "slug": "the-city-consumed",
+      "title": "شهرِ گرفته‌شده",
+      "title_en": "The City Consumed",
+      "chapter": "فصل هفتم — شهر در آتش",
+      "description": "قاب پایانی توالی: همه‌ی شهر در شعله و دود، و تنها نور، آتش است. ساختمان‌های پیش‌زمینه تیره و در حال فروریختن‌اند و ذرات نور در تمام قاب پراکنده‌اند.",
+      "tags": [
+        "قاب پایانی",
+        "شهر سوخته",
+        "فروریزش",
+        "ذرات نور"
+      ],
+      "width": 3328,
+      "height": 1244,
+      "original_bytes": 3832423,
+      "source_file": "extracted/",
+      "duplicate_files": [],
+      "text_on_image": null,
+      "zip_file": "images/06-the-city-consumed.webp"
+    },
+    {
+      "order": 7,
+      "slug": "13-burning-city-companions",
+      "title": "همراهان در شهر سوزان",
+      "title_en": "Burning City Companions",
+      "chapter": "فصل ۳ — رویارویی زیر ماه",
+      "description": "پشت پسر و دختر از نمای نیم‌رخ دیده می‌شود؛ هر دو به شهری نگاه می‌کنند که تا افق در آتش است و ماه خونین بالای آن می‌درخشد. درفش‌های سوخته و توروی شکسته در حاشیه‌ها قاب را پر کرده‌اند. این تصویر پایان فصل است: سوگ، خشم و تصمیم برای بازگشت.",
+      "tags": [
+        "پایان فصل",
+        "آتش",
+        "ماه خونین",
+        "دو شخصیت"
+      ],
+      "width": 1672,
+      "height": 941,
+      "original_bytes": 2076919,
+      "source_file": "extracted/P9/13-burning-city-companions.png",
+      "duplicate_files": [
+        "P2/frame-002.png"
+      ],
+      "text_on_image": null,
+      "zip_file": "images/07-13-burning-city-companions.webp"
+    },
+    {
+      "order": 8,
+      "slug": "05-burning-castle",
+      "title": "قلعه‌ی سوزان",
+      "title_en": "Burning Castle",
+      "chapter": "فصل ۲ — آتش و تعقیب",
+      "description": "پسر و دختر در پیش‌زمینه ایستاده‌اند و به شهری نگاه می‌کنند که معبدهای چندطبقه‌اش یک‌سره در آتش است. ماه خونین از میان دود بالا آمده و درفش‌های پاره از دروازه‌های توروی آویزان‌اند. کنتراست سیلوئت‌های سیاه با نارنجی شعله، سنگین‌ترین تصویر مجموعه از نظر رنگ است.",
+      "tags": [
+        "آتش",
+        "ماه خونین",
+        "توروی",
+        "سیلوئت"
+      ],
+      "width": 1672,
+      "height": 941,
+      "original_bytes": 2100828,
+      "source_file": "extracted/P7/05-burning-castle.png",
+      "duplicate_files": [],
+      "text_on_image": null,
+      "zip_file": "images/08-05-burning-castle.webp"
+    },
+    {
+      "order": 9,
+      "slug": "04-the-red-eyed-entity",
+      "title": "موجود چشم‌سرخ",
+      "title_en": "The Red-Eyed Entity",
+      "chapter": "فصل ۱ — شکاف و بیداری",
+      "description": "هیولایی با موهای پریشان و لبخندی پر از دندان، در قاب نزدیک نما شده است؛ دو حلقه‌ی قرمز کوچک جای چشم‌هایش را گرفته‌اند. پشت سرش رشته‌های تیره مثل ریشه در هوا پیچیده و کوه‌های سرخ و درختان مرده افق را پر کرده‌اند. این چهره، تجسم تهدید اصلی داستان است: آرام، خندان و بی‌پایان.",
+      "tags": [
+        "آنتاگونیست",
+        "کوهستان سرخ",
+        "ترسناک",
+        "کلوزآپ"
+      ],
+      "width": 1672,
+      "height": 941,
+      "original_bytes": 1765198,
+      "source_file": "extracted/P7/04-the-red-eyed-entity.png",
+      "duplicate_files": [],
+      "text_on_image": null,
+      "zip_file": "images/09-04-the-red-eyed-entity.webp"
+    },
+    {
+      "order": 10,
+      "slug": "girl-in-tears",
+      "title": "دختر در اشک",
+      "title_en": "Girl in Tears",
+      "chapter": "فصل هشتم — شکار و رخداد",
+      "description": "دختر با چشمان خیس و دهان باز، در حالی که موهایش در باد پخش شده‌اند؛ آتش و دود پشت سرش. اشک روی گونه، تنها نقطه‌ی سرد و روشن در قاب است.",
+      "tags": [
+        "اشک",
+        "احساس",
+        "باد",
+        "آتش"
+      ],
+      "width": 6601,
+      "height": 2812,
+      "original_bytes": 10469171,
+      "source_file": "extracted/",
+      "duplicate_files": [],
+      "text_on_image": null,
+      "zip_file": "images/10-girl-in-tears.webp"
+    },
+    {
+      "order": 11,
+      "slug": "the-giant-hand",
+      "title": "دستِ غول‌آسا",
+      "title_en": "The Giant Hand",
+      "chapter": "فصل هشتم — شکار و رخداد",
+      "description": "بسته‌ترین قاب شیت: دستی عظیم کل پیش‌زمینه را گرفته و صورت موجود پشت آن دیده می‌شود. اعوجاج پرسپکتیو، حس بلعیده‌شدن را می‌سازد.",
+      "tags": [
+        "دست غول‌آسا",
+        "پرسپکتیو",
+        "اعوجاج",
+        "وحشت"
+      ],
+      "width": 6679,
+      "height": 2832,
+      "original_bytes": 8764847,
+      "source_file": "extracted/",
+      "duplicate_files": [],
+      "text_on_image": null,
+      "zip_file": "images/11-the-giant-hand.webp"
+    },
+    {
+      "order": 12,
+      "slug": "final-close-up-girl",
+      "title": "کلوزآپ پایانی دختر",
+      "title_en": "Final Close-Up: Girl",
+      "chapter": "فصل هشتم — شکار و رخداد",
+      "description": "دختر با چشمان اشک‌آلود و دهان باز، رو به بیرون قاب؛ رشته‌های مو در جهت حرکت کشیده شده‌اند. همان نور و همان دود قاب قبلی، برای هم‌خوانی دو واکنش.",
+      "tags": [
+        "کلوزآپ",
+        "اشک",
+        "حرکت مو",
+        "هم‌خوانی"
+      ],
+      "width": 6604,
+      "height": 2820,
+      "original_bytes": 10244461,
+      "source_file": "extracted/",
+      "duplicate_files": [],
+      "text_on_image": null,
+      "zip_file": "images/12-final-close-up-girl.webp"
+    },
+    {
+      "order": 13,
+      "slug": "frame-013",
+      "title": "کی‌فریم ۰۱۳ — فریاد و دست دراز",
+      "title_en": "frame-013 / rescue-02-01",
+      "chapter": "کی‌فریم‌ها و کارت‌های سیستم",
+      "description": "پسر در حال فریاد زدن با دست دراز به سمت راست قاب؛ پشت سرش معبد سوزان و دود غلیظ. زانوها خم و بدن به جلو متمایل است، انگار همان لحظه از جا کنده شده. در P7 با نام rescue-02-01 بایگانی شده است.",
+      "tags": [
+        "کی‌فریم",
+        "فریاد",
+        "اکشن",
+        "کاور نجات"
+      ],
+      "width": 996,
+      "height": 592,
+      "original_bytes": 492563,
+      "source_file": "extracted/P2/frame-013.png",
+      "duplicate_files": [
+        "P7/crops/rescue-02-01.png"
+      ],
+      "text_on_image": null,
+      "zip_file": "images/13-frame-013.webp"
+    },
+    {
+      "order": 14,
+      "slug": "01-reaching-through-the-rift",
+      "title": "دست‌درازی از دل شکاف",
+      "title_en": "Reaching Through the Rift",
+      "chapter": "فصل ۱ — شکاف و بیداری",
+      "description": "دو سایه‌ی انسانی در برابر گردابی از ابرهای سرخ ایستاده‌اند و هر دو دست به سوی هم دراز کرده‌اند. پیکره‌ی جلو، پشت به بیننده، در حال دویدن به سمت شکاف است و پیکره‌ی دور، از داخل گرداب به بیرون دست می‌کشد. آسمان کاملاً از دود و نور قرمز پوشیده شده و افق در تاریکی مطلق فرو رفته است؛ این نما نقطه‌ی صفر داستان است: لحظه‌ای که یک دنیا از دیگری جدا می‌شود.",
+      "tags": [
+        "سایه‌روشن",
+        "گرداب سرخ",
+        "لحظه‌ی صفر",
+        "نماهای باز"
+      ],
+      "width": 1672,
+      "height": 941,
+      "original_bytes": 1482008,
+      "source_file": "extracted/P7/01-reaching-through-the-rift.png",
+      "duplicate_files": [],
+      "text_on_image": null,
+      "zip_file": "images/14-01-reaching-through-the-rift.webp"
+    },
+    {
+      "order": 15,
+      "slug": "03-pulled-into-the-void",
+      "title": "کشیده‌شدن به تهی",
+      "title_en": "Pulled into the Void",
+      "chapter": "فصل ۱ — شکاف و بیداری",
+      "description": "دختری با موهای بلند در حالی که به سمت دوربین دست می‌کشد، به داخل گردابی سرخ کشیده می‌شود. سنگ‌های شکسته در هوا معلق‌اند و لبه‌ی گرداب مانند زخمی در آسمان باز شده است. دست او در پیش‌زمینه بزرگ و تار است؛ ترکیب‌بندی، حس سقوط و ناتوانی نجات را به بیننده منتقل می‌کند.",
+      "tags": [
+        "گرداب",
+        "سقوط",
+        "پرسپکتیو",
+        "شخصیت زن"
+      ],
+      "width": 1672,
+      "height": 941,
+      "original_bytes": 1582621,
+      "source_file": "extracted/P7/03-pulled-into-the-void.png",
+      "duplicate_files": [],
+      "text_on_image": null,
+      "zip_file": "images/15-03-pulled-into-the-void.webp"
+    },
+    {
+      "order": 16,
+      "slug": "final-close-up-boy",
+      "title": "کلوزآپ پایانی پسر",
+      "title_en": "Final Close-Up: Boy",
+      "chapter": "فصل هشتم — شکار و رخداد",
+      "description": "صورت پسر با اشک و دهان باز، آتش زرد-نارنجی پشت سر و دود در لبه‌ها. قابِ واکنش نهایی پیش از نمای پایانی.",
+      "tags": [
+        "کلوزآپ",
+        "اشک",
+        "واکنش",
+        "آتش"
+      ],
+      "width": 6688,
+      "height": 2820,
+      "original_bytes": 9727274,
+      "source_file": "extracted/",
+      "duplicate_files": [],
+      "text_on_image": null,
+      "zip_file": "images/16-final-close-up-boy.webp"
+    },
+    {
+      "order": 17,
+      "slug": "02-system-awakening",
+      "title": "بیداری سامانه",
+      "title_en": "System Awakening",
+      "chapter": "فصل ۱ — شکاف و بیداری",
+      "description": "کلوزآپ چهره‌ی نوجوان با موهای آشفته؛ چشم راستش با خطوط گلیچ و واژه‌ی «System» روشن شده و دهانش از ترس باز مانده است. عرق روی صورت و مویرگ‌های قرمز نور، حالت وحشت و هیجان را همزمان می‌سازند. عمق میدان کم و پس‌زمینه‌ی کاملاً سیاه، تمام توجه را روی چشم مکانیکی متمرکز می‌کند.",
+      "tags": [
+        "کلوزآپ",
+        "گلیچ",
+        "رابط سیستم",
+        "چشم قرمز"
+      ],
+      "width": 1673,
+      "height": 940,
+      "original_bytes": 1092488,
+      "source_file": "extracted/P7/02-system-awakening.png",
+      "duplicate_files": [],
+      "text_on_image": null,
+      "zip_file": "images/17-02-system-awakening.webp"
+    },
+    {
+      "order": 18,
+      "slug": "frame-031",
+      "title": "کارت هشدار — گلیچ راه‌اندازی",
+      "title_en": "SYSTEM INITIALIZING… (glitch)",
+      "chapter": "کی‌فریم‌ها و کارت‌های سیستم",
+      "description": "کارت هشدار قرمز با مثلث اخطار: «SYSTEM INITIALIZING…» و «UNKNOWN DIMENSION DETECTED»، همراه با نویز افقی و پارازیت دیجیتال در سراسر تصویر. نسخه‌ی پرجنب‌وجوش همان پیام‌های کارت‌های ۰۰۱ و ۰۰۲ که برای لحظه‌ی تکان داستان استفاده می‌شود. نسخه‌ی برش‌خورده: quest-03-01.",
+      "tags": [
+        "هشدار",
+        "گلیچ",
+        "نویز",
+        "کارت متنی"
+      ],
+      "width": 1106,
+      "height": 442,
+      "original_bytes": 432568,
+      "source_file": "extracted/P4/frame-031.png",
+      "duplicate_files": [
+        "P7/crops/quest-03-01.png"
+      ],
+      "text_on_image": "SYSTEM INITIALIZING… / UNKNOWN DIMENSION DETECTED",
+      "zip_file": "images/18-frame-031.webp"
+    },
+    {
+      "order": 19,
+      "slug": "frame-012",
+      "title": "کی‌فریم ۰۱۲ — چشم سرخ بیدار",
+      "title_en": "frame-012 / quest-03-02",
+      "chapter": "کی‌فریم‌ها و کارت‌های سیستم",
+      "description": "نیم‌رخ پسر با یک چشم قرمز درخشان در میان آسمان ابری خاکستری و سنگ‌های معلق. نور قرمز فقط روی گونه و چشم او افتاده و بقیه‌ی صورت در سایه است. حس «قدرت تازه‌ بیدارشده» را می‌سازد؛ نسخه‌ی برش‌خورده‌اش quest-03-02 نام دارد.",
+      "tags": [
+        "چشم قرمز",
+        "بیداری",
+        "سنگ معلق",
+        "کلوزآپ"
+      ],
+      "width": 1096,
+      "height": 442,
+      "original_bytes": 348696,
+      "source_file": "extracted/P2/frame-012.png",
+      "duplicate_files": [
+        "P7/crops/quest-03-02.png"
+      ],
+      "text_on_image": null,
+      "zip_file": "images/19-frame-012.webp"
+    },
+    {
+      "order": 20,
+      "slug": "frame-032",
+      "title": "کارت هشدار — «نجاتش بده…»",
+      "title_en": "SYSTEM ALERT — SAVE HER…",
+      "chapter": "کی‌فریم‌ها و کارت‌های سیستم",
+      "description": "روی سیلوئت پسر، کادر قرمز هشداری باز شده: «SYSTEM ALERT» و در دو خط «NEW QUEST AVAILABLE» و «SAVE HER…». پشت کادر، بافت پارازیت و لکه‌های قرمز دیده می‌شود. مهم‌ترین قلاب داستانی مجموعه؛ نسخه‌ی برش‌خورده: quest-03-03.",
+      "tags": [
+        "هشدار",
+        "کوئست",
+        "قلاب داستانی",
+        "کارت متنی"
+      ],
+      "width": 1106,
+      "height": 442,
+      "original_bytes": 373047,
+      "source_file": "extracted/P4/frame-032.png",
+      "duplicate_files": [
+        "P7/crops/quest-03-03.png"
+      ],
+      "text_on_image": "SYSTEM ALERT / NEW QUEST AVAILABLE / SAVE HER…",
+      "zip_file": "images/20-frame-032.webp"
+    },
+    {
+      "order": 21,
+      "slug": "frame-033",
+      "title": "کی‌فریم ۰۳۳ — پیکارگر و ماه سرخ",
+      "title_en": "frame-033 / rescue-03-01",
+      "chapter": "کی‌فریم‌ها و کارت‌های سیستم",
+      "description": "سیلوئت کامل جنگاور با شنل بلند در پیش‌زمینه، رو به ماه سرخ بزرگ و دژی روی صخره. دود و مه همه‌ی پایین قاب را پوشانده و تنها لبه‌ی ماه و پنجره‌های دژ روشن‌اند. این کی‌فریم آستانه‌ی حرکت نهایی به سوی دژ است؛ نسخه‌ی برش‌خورده: rescue-03-01.",
+      "tags": [
+        "کی‌فریم",
+        "ماه سرخ",
+        "دژ",
+        "سیلوئت"
+      ],
+      "width": 1012,
+      "height": 586,
+      "original_bytes": 572376,
+      "source_file": "extracted/P4/frame-033.png",
+      "duplicate_files": [
+        "P7/crops/rescue-03-01.png"
+      ],
+      "text_on_image": null,
+      "zip_file": "images/21-frame-033.webp"
+    },
+    {
+      "order": 22,
+      "slug": "08-hidden-in-the-shadows",
+      "title": "پنهان در سایه‌ها",
+      "title_en": "Hidden in the Shadows",
+      "chapter": "فصل ۲ — آتش و تعقیب",
+      "description": "قاب از میان تیغه‌های سیاه و تیز موها ساخته شده و در فاصله‌ی میان آن‌ها یک چشم سرخ با مردمک باریک دیده می‌شود؛ داخل همان چشم، معبدی چندطبقه و آسمان طلایی انعکاس یافته است. برگ‌های افرا در دو طرف قاب شناورند. تصویر با کمترین اطلاعات، بیشترین حس تعقیب‌شدن را می‌سازد.",
+      "tags": [
+        "قاب‌بندی تیغه‌ای",
+        "چشم",
+        "معبد",
+        "متعلی"
+      ],
+      "width": 1672,
+      "height": 941,
+      "original_bytes": 1616027,
+      "source_file": "extracted/P7/08-hidden-in-the-shadows.png",
+      "duplicate_files": [],
+      "text_on_image": null,
+      "zip_file": "images/22-08-hidden-in-the-shadows.webp"
+    },
+    {
+      "order": 23,
+      "slug": "12-approach-to-the-fortress",
+      "title": "نزدیک‌شدن به دژ",
+      "title_en": "Approach to the Fortress",
+      "chapter": "فصل ۳ — رویارویی زیر ماه",
+      "description": "سامورایی روی لبه‌ی صخره ایستاده و به دژی نگاه می‌کند که روی چند طبقه صخره و مه بنا شده است. درفش‌های سرخ با نشان دایره‌ای در مسیر کاشته شده‌اند و ماه طلایی بزرگ پشت برج اصلی می‌درخشد. این نما آستانه‌ی ورود به قلمرو دشمن است.",
+      "tags": [
+        "دژ",
+        "درفش سرخ",
+        "ماه طلایی",
+        "منظره"
+      ],
+      "width": 1672,
+      "height": 941,
+      "original_bytes": 2202749,
+      "source_file": "extracted/P9/12-approach-to-the-fortress.png",
+      "duplicate_files": [],
+      "text_on_image": null,
+      "zip_file": "images/23-12-approach-to-the-fortress.webp"
+    },
+    {
+      "order": 24,
+      "slug": "11-katana-and-the-castle",
+      "title": "کاتانا و قلعه",
+      "title_en": "Katana and the Castle",
+      "chapter": "فصل ۳ — رویارویی زیر ماه",
+      "description": "نمای اول‌شخص از پشت شانه‌ی جنگاور: دستی که کاتانایی براق را افقی نگه داشته و تیغه تا نیمه‌ی قاب ادامه دارد. در دوردست قلعه‌ای روی صخره با پنجره‌های روشن زیر ماه کامل ایستاده و شاخه‌ی افرای سرخ قاب را بسته است. تیغه به‌عنوان خط راهنما، نگاه را به هدف هدایت می‌کند.",
+      "tags": [
+        "نمای اول‌شخص",
+        "کاتانا",
+        "قلعه",
+        "خط راهنما"
+      ],
+      "width": 1672,
+      "height": 941,
+      "original_bytes": 2366842,
+      "source_file": "extracted/P9/11-katana-and-the-castle.png",
+      "duplicate_files": [
+        "P5/frame-039.png"
+      ],
+      "text_on_image": null,
+      "zip_file": "images/24-11-katana-and-the-castle.webp"
+    },
+    {
+      "order": 25,
+      "slug": "07-bridge-to-the-moon",
+      "title": "پل تا ماه",
+      "title_en": "Bridge to the Moon",
+      "chapter": "فصل ۲ — آتش و تعقیب",
+      "description": "سامورایی کلاه‌به‌سر روی پلی چوبی راه می‌رود که از میان مه بالا می‌رود و ردیف دروازه‌های توروی آن را تا قرص کامل ماه ادامه می‌دهد. معبدهای معلق روی صخره‌ها و آبشارها در دو طرف دیده می‌شوند و شاخه‌ی افرای سرخ از گوشه‌ی قاب آویزان است. ترکیب‌بندی خطی پل، چشم را مستقیم به ماه می‌برد.",
+      "tags": [
+        "پل",
+        "ماه کامل",
+        "توروی",
+        "منظره"
+      ],
+      "width": 1672,
+      "height": 941,
+      "original_bytes": 2316274,
+      "source_file": "extracted/P7/07-bridge-to-the-moon.png",
+      "duplicate_files": [],
+      "text_on_image": null,
+      "zip_file": "images/25-07-bridge-to-the-moon.webp"
+    },
+    {
+      "order": 26,
+      "slug": "06-samurai-chase-sequence",
+      "title": "سکانس تعقیب سامورایی",
+      "title_en": "Samurai Chase Sequence",
+      "chapter": "فصل ۲ — آتش و تعقیب",
+      "description": "یک شیت سه‌ردیفه از ژست‌های پیوسته‌ی یک سامورایی: از ایستادن و کشیدن شمشیر تا حمله، جهش و فرود. هر فریم یک سیلوئت کامل روی پس‌زمینه‌ی طلایی ماه و معبدهای مه‌گرفته است و برگ‌های سرخ افرا در قاب پراکنده‌اند. این تصویر عملاً نقشه‌ی حرکت (keyframe sheet) برای انیمیشن تعقیب است.",
+      "tags": [
+        "شیت حرکت",
+        "کی‌فریم",
+        "سامورایی",
+        "طلایی"
+      ],
+      "width": 1672,
+      "height": 941,
+      "original_bytes": 2523580,
+      "source_file": "extracted/P7/06-samurai-chase-sequence.png",
+      "duplicate_files": [
+        "P5/frame-040.png"
+      ],
+      "text_on_image": null,
+      "zip_file": "images/26-06-samurai-chase-sequence.webp"
+    },
+    {
+      "order": 27,
+      "slug": "10-lone-warrior-and-patrol",
+      "title": "جنگاور تنها و گشت",
+      "title_en": "Lone Warrior and Patrol",
+      "chapter": "فصل ۳ — رویارویی زیر ماه",
+      "description": "یک سامورایی تنها از سمت چپ به سمت سه سرباز نیزه‌دار می‌رود که درفش‌هایشان با نشان خانوادگی در باد است. هر چهار نفر روی سطح آب‌مانند و بازتاب‌دار حرکت می‌کنند و ماه کامل بالای معبد قرار دارد. فضای خالی میان دو گروه، تنش لحظه‌ی پیش از حمله را می‌سازد.",
+      "tags": [
+        "گشت",
+        "درفش",
+        "بازتاب",
+        "تنش"
+      ],
+      "width": 1672,
+      "height": 941,
+      "original_bytes": 2303276,
+      "source_file": "extracted/P9/10-lone-warrior-and-patrol.png",
+      "duplicate_files": [
+        "P5/frame-041.png"
+      ],
+      "text_on_image": null,
+      "zip_file": "images/27-10-lone-warrior-and-patrol.webp"
+    },
+    {
+      "order": 28,
+      "slug": "hunter-walking-toward-patrol",
+      "title": "قدم‌زدن به سوی گشت",
+      "title_en": "Walking Toward the Patrol",
+      "chapter": "فصل چهارم — شکارچی زیر ماه",
+      "description": "از پشت شانه‌ی رونین: شنل بلند و کلاه‌ی مخروطی، شمشیر در دست راست و نگاه به گشتِ پیش‌رو. درفش‌ها در دوردست و ماه از میان معبد می‌تابد. قاب، حس «شکارچی که خودش شکار شده» را می‌سازد.",
+      "tags": [
+        "از پشت شانه",
+        "شنل",
+        "گشت",
+        "مه"
+      ],
+      "width": 2216,
+      "height": 1240,
+      "original_bytes": 2484365,
+      "source_file": "extracted/",
+      "duplicate_files": [],
+      "text_on_image": null,
+      "zip_file": "images/28-hunter-walking-toward-patrol.webp"
+    },
+    {
+      "order": 29,
+      "slug": "first-lunge",
+      "title": "اولین حمله",
+      "title_en": "First Lunge",
+      "chapter": "فصل چهارم — شکارچی زیر ماه",
+      "description": "رونین با بدنی متمایل به جلو و شمشیر کشیده به صف سربازان می‌زند؛ آب زیر پایش پاشیده و درفش‌ها بالای سر گشت تکان می‌خورند. ماه پشت معبد و برگ‌های سرخ در گوشه‌ی راست قاب، صحنه را به همان پالت آبی-نقره‌ای وفادار نگه داشته‌اند.",
+      "tags": [
+        "اکشن",
+        "پاشش آب",
+        "حمله",
+        "آبی-نقره‌ای"
+      ],
+      "width": 2211,
+      "height": 1242,
+      "original_bytes": 2898676,
+      "source_file": "extracted/",
+      "duplicate_files": [],
+      "text_on_image": null,
+      "zip_file": "images/29-first-lunge.webp"
+    },
+    {
+      "order": 30,
+      "slug": "low-stance-blade-arc",
+      "title": "قوس شمشیر در نشست پایین",
+      "title_en": "Low Stance Blade Arc",
+      "chapter": "فصل چهارم — شکارچی زیر ماه",
+      "description": "رونین در نشستِ پایین و باز، شمشیر را در قوسی افقی می‌گرداند؛ ردِ درخشان تیغه تمام عرض قاب را پر کرده است. در پس‌زمینه گشت و درفش‌ها و در پیش‌زمینه پاشش آب. ترکیب‌بندی، حرکت چرخشی ضربه را به تصویر می‌کشد.",
+      "tags": [
+        "قوس شمشیر",
+        "نشست پایین",
+        "رد نور",
+        "حرکت"
+      ],
+      "width": 2216,
+      "height": 1240,
+      "original_bytes": 2793249,
+      "source_file": "extracted/",
+      "duplicate_files": [],
+      "text_on_image": null,
+      "zip_file": "images/30-low-stance-blade-arc.webp"
+    },
+    {
+      "order": 31,
+      "slug": "09-clash-under-the-moon",
+      "title": "برخورد زیر ماه",
+      "title_en": "Clash Under the Moon",
+      "chapter": "فصل ۳ — رویارویی زیر ماه",
+      "description": "دو سامورایی در وسط دریاچه‌ای کم‌عمق، شمشیرهایشان را به هم کوبیده‌اند و جرقه‌ی سفید مرکز قاب را روشن کرده است. ماه بزرگ و مه‌آلود پشت سر آن‌ها و دروازه‌های توروی پراکنده در حاشیه‌ی نما دیده می‌شود. پالت تقریباً تک‌رنگ (خاکستری و کرم) است و تنها برگ‌های سرخ افرا رنگ می‌آورند.",
+      "tags": [
+        "نبرد",
+        "ماه",
+        "تک‌رنگ",
+        "جرقه"
+      ],
+      "width": 1672,
+      "height": 941,
+      "original_bytes": 2423742,
+      "source_file": "extracted/P9/09-clash-under-the-moon.png",
+      "duplicate_files": [
+        "P5/frame-042.png"
+      ],
+      "text_on_image": null,
+      "zip_file": "images/31-09-clash-under-the-moon.webp"
+    },
+    {
+      "order": 32,
+      "slug": "blades-meeting",
+      "title": "برخورد دو تیغه",
+      "title_en": "Blades Meeting",
+      "chapter": "فصل چهارم — شکارچی زیر ماه",
+      "description": "نزدیک‌ترین نمای نبرد: دو تیغه به هم رسیده‌اند و هلالی از نور سفید میانشان باز شده است. تیغه‌ی رونین از چپ و تیغه‌ی سرباز از راست، و جرقه‌ها و گلبرگ‌های سرخ در هوا معلق‌اند. تک‌قابِ اوجِ درگیری.",
+      "tags": [
+        "برخورد",
+        "جرقه",
+        "گلبرگ سرخ",
+        "کلوزآپ اکشن"
+      ],
+      "width": 2216,
+      "height": 1240,
+      "original_bytes": 2756187,
+      "source_file": "extracted/",
+      "duplicate_files": [],
+      "text_on_image": null,
+      "zip_file": "images/32-blades-meeting.webp"
+    },
+    {
+      "order": 33,
+      "slug": "leaping-strike",
+      "title": "جهش و ضربه",
+      "title_en": "Leaping Strike",
+      "chapter": "فصل چهارم — شکارچی زیر ماه",
+      "description": "سربازی در هوا جهیده و شمشیرش را بالای سر برده، در حالی که سرباز دیگری در پایین قاب خم شده است. دروازه‌ی توروی و ماه پشت صحنه دیده می‌شوند و برگ‌های سرخ در مسیر حرکت پراکنده‌اند.",
+      "tags": [
+        "جهش",
+        "توروی",
+        "ضربه‌ی هوایی",
+        "سیلوئت"
+      ],
+      "width": 2211,
+      "height": 1240,
+      "original_bytes": 2721848,
+      "source_file": "extracted/",
+      "duplicate_files": [],
+      "text_on_image": null,
+      "zip_file": "images/33-leaping-strike.webp"
+    },
+    {
+      "order": 34,
+      "slug": "full-moon-slash",
+      "title": "قوس کامل ماه‌شکل",
+      "title_en": "Full-Moon Slash",
+      "chapter": "فصل چهارم — شکارچی زیر ماه",
+      "description": "رونین ضربه‌ای تمام‌دور زده و ردِ تیغه، دایره‌ای کامل مثل ماه ساخته است. ماه واقعی در پس‌زمینه و قوس نورانی در پیش‌زمینه، دو دایره‌ی هم‌مرکز ساخته‌اند؛ خون و گلبرگ سرخ در فضای میان آن‌ها پراکنده است.",
+      "tags": [
+        "ضربه‌ی تمام‌دور",
+        "دایره",
+        "ماه",
+        "اوج نبرد"
+      ],
+      "width": 2216,
+      "height": 1240,
+      "original_bytes": 3049489,
+      "source_file": "extracted/",
+      "duplicate_files": [],
+      "text_on_image": null,
+      "zip_file": "images/34-full-moon-slash.webp"
+    },
+    {
+      "order": 35,
+      "slug": "walking-past-the-torii",
+      "title": "گذر از توروی",
+      "title_en": "Walking Past the Torii",
+      "chapter": "فصل چهارم — شکارچی زیر ماه",
+      "description": "قاب پایانی شیت: رونین به سمت راست می‌رود و از برابر دروازه‌ی توروی می‌گذرد؛ معبدهای چندطبقه در مه و افرای سرخ در لبه‌ی راست. آب زیر پا بازتاب آسمان را دارد و کادر با آرامش بسته می‌شود.",
+      "tags": [
+        "قاب پایانی",
+        "توروی",
+        "افرای سرخ",
+        "بازتاب"
+      ],
+      "width": 2211,
+      "height": 1240,
+      "original_bytes": 2863653,
+      "source_file": "extracted/",
+      "duplicate_files": [],
+      "text_on_image": null,
+      "zip_file": "images/35-walking-past-the-torii.webp"
+    },
+    {
+      "order": 36,
+      "slug": "aftermath-lone-stand",
+      "title": "پس از نبرد",
+      "title_en": "Aftermath: Lone Stand",
+      "chapter": "فصل چهارم — شکارچی زیر ماه",
+      "description": "رونین با شمشیر پایین‌آمده در میان سربازان افتاده ایستاده است؛ نیزه‌ها و درفش‌ها روی زمین‌اند. ماه بزرگ پشت معبد و مه همه‌ی پایین قاب را پوشانده. تصویرِ سکوت بعد از خشونت.",
+      "tags": [
+        "پس از نبرد",
+        "سکوت",
+        "ماه",
+        "میدان"
+      ],
+      "width": 2216,
+      "height": 1240,
+      "original_bytes": 2869238,
+      "source_file": "extracted/",
+      "duplicate_files": [],
+      "text_on_image": null,
+      "zip_file": "images/36-aftermath-lone-stand.webp"
+    }
+  ]
+}
