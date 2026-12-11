@@ -1,0 +1,15 @@
+# Local Python environment and large tool binaries
+production/.venv/
+production/.tools/
+production/work/
+__pycache__/
+*.py[cod]
+
+# Re-renderable animation intermediates; the encoded final MP4 is committed separately.
+FINAL_DELIVERY/SOURCE_FRAMES/ANIMATED_12FPS/
+FINAL_DELIVERY/SOURCE_FRAMES/ORIGINALS/
+FINAL_DELIVERY/AUDIO/
+FINAL_DELIVERY/VIDEO/VIDEO_PROBE.json
+FINAL_DELIVERY/CONTACT_SHEETS/*.jpg
+FINAL_DELIVERY/BLENDER_PROJECT/*.blend
+FINAL_DELIVERY/COMFYUI_WORKFLOWS/roundtrip_output/
