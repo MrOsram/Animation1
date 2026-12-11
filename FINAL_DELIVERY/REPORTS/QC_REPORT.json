@@ -1,0 +1,187 @@
+{
+  "results": [
+    {
+      "name": "Frame inventory",
+      "status": "PASS",
+      "details": "576 rows; expected 576"
+    },
+    {
+      "name": "All frame files decode at 1920×1080",
+      "status": "PASS",
+      "details": "checked 576 entries; no decode, size or SHA-256 errors"
+    },
+    {
+      "name": "At least 48 genuinely distinct renderings per sequence",
+      "status": "PASS",
+      "details": "S01 48 unique drawings, S02 60 unique drawings, S03 72 unique drawings, S04 72 unique drawings, S05 60 unique drawings, S06 60 unique drawings, S07 96 unique drawings, S08 48 unique drawings, S09 60 unique drawings"
+    },
+    {
+      "name": "Storyboard source mapping",
+      "status": "PASS",
+      "details": "37 shots; SH01 and storyboard position 35 use source item 35; SH21 is the item-32 blade-contact insert"
+    },
+    {
+      "name": "Original source artwork remains unchanged",
+      "status": "PASS",
+      "details": "verified 36 original SHA-256 digests"
+    },
+    {
+      "name": "Derived clean plates",
+      "status": "PASS",
+      "details": "bridge_clean.jpg 910×900, patrol_clean.jpg 1000×900"
+    },
+    {
+      "name": "Pose cutout alpha channels",
+      "status": "PASS",
+      "details": "17 RGBA cutouts; all have non-opaque alpha ranges"
+    },
+    {
+      "name": "Audio master format/duration",
+      "status": "PASS",
+      "details": "PCM 2 ch / 48000 Hz / 48.000s"
+    },
+    {
+      "name": "Final MP4 streams/metadata",
+      "status": "PASS",
+      "details": "h264 1920×1080 @ 24/1; 1152 frames / 48.000s; audio aac 48000 Hz, 2 ch; 31,925,594 bytes; SHA-256 4336cbb1bfaa6c745ebc57450d25ef680a707716335279118b5042f7fdcf11e0"
+    },
+    {
+      "name": "Full MP4 decode",
+      "status": "PASS",
+      "details": "full video/audio decode completed with no FFmpeg errors"
+    }
+  ],
+  "video_probe": {
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+        "profile": "High",
+        "codec_type": "video",
+        "codec_tag_string": "avc1",
+        "codec_tag": "0x31637661",
+        "width": 1920,
+        "height": 1080,
+        "coded_width": 1920,
+        "coded_height": 1080,
+        "closed_captions": 0,
+        "film_grain": 0,
+        "has_b_frames": 2,
+        "pix_fmt": "yuv420p",
+        "level": 41,
+        "chroma_location": "left",
+        "field_order": "progressive",
+        "refs": 1,
+        "is_avc": "true",
+        "nal_length_size": "4",
+        "id": "0x1",
+        "r_frame_rate": "24/1",
+        "avg_frame_rate": "24/1",
+        "time_base": "1/12288",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 589824,
+        "duration": "48.000000",
+        "bit_rate": "5129587",
+        "bits_per_raw_sample": "8",
+        "nb_frames": "1152",
+        "extradata_size": 43,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0
+        },
+        "tags": {
+          "language": "und",
+          "handler_name": "VideoHandler",
+          "vendor_id": "[0][0][0][0]"
+        }
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_long_name": "AAC (Advanced Audio Coding)",
+        "profile": "LC",
+        "codec_type": "audio",
+        "codec_tag_string": "mp4a",
+        "codec_tag": "0x6134706d",
+        "sample_fmt": "fltp",
+        "sample_rate": "48000",
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bits_per_sample": 0,
+        "initial_padding": 0,
+        "id": "0x2",
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "time_base": "1/48000",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 2205696,
+        "duration": "45.952000",
+        "bit_rate": "193868",
+        "nb_frames": "2155",
+        "extradata_size": 5,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0
+        },
+        "tags": {
+          "language": "und",
+          "handler_name": "SoundHandler",
+          "vendor_id": "[0][0][0][0]"
+        }
+      }
+    ],
+    "format": {
+      "filename": "/home/user/Animation1/FINAL_DELIVERY/VIDEO/ANIME_SHORT_FINAL_1080P24.mp4",
+      "nb_streams": 2,
+      "nb_programs": 0,
+      "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+      "format_long_name": "QuickTime / MOV",
+      "start_time": "0.000000",
+      "duration": "48.000000",
+      "size": "31925594",
+      "bit_rate": "5320932",
+      "probe_score": 100,
+      "tags": {
+        "major_brand": "isom",
+        "minor_version": "512",
+        "compatible_brands": "isomiso2avc1mp41",
+        "title": "The Red Rift — Moon over the Sleeping City",
+        "encoder": "Lavf58.24.100",
+        "comment": "12 authored drawings per second, held on twos at 24 fps; no AI interpolation"
+      }
+    }
+  }
+}
